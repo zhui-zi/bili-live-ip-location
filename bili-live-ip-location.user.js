@@ -23,7 +23,7 @@
 // @connect      passport.bilibili.com
 // @connect      api.live.bilibili.com
 // @run-at       document-start
-// @license      LicenseRef-MITNC-1.0
+// @license      MIT
 // ==/UserScript==
 
 (() => {

@@ -47,4 +47,4 @@ Bilibili's web live APIs do not expose a user's `IP属地`; only the mobile App 
 
 ## License
 
-[MITNC-1.0](./LICENSE)
+[MIT](./LICENSE)
